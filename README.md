@@ -31,7 +31,7 @@ into the folder you pick.
 Then paste this one sentence into the chat, exactly as written:
 
 ```
-Install the Dig plugin: run /plugin marketplace add line7works/dig and then /plugin install dig@dig, ignore any configuration prompts during install, and then remind me to start a new chat and say "set up Dig".
+Install the Dig plugin: run /plugin marketplace add tiny-tunnel-dot/dig and then /plugin install dig@dig, ignore any configuration prompts during install, and then remind me to start a new chat and say "set up Dig".
 ```
 
 Two things to expect:
